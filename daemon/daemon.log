@@ -1,0 +1,416 @@
+2026-01-01 20:23:26,766 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:24:21,063 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:24:32,422 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:25:17,074 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:25:17,082 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:25:17,082 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:25:17,086 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:25:17,086 - INFO - Running in CLI mode
+2026-01-01 20:25:17,086 - ERROR - Daemon encountered an error: CLI_Option() takes no arguments
+2026-01-01 20:25:22,854 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:25:22,862 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:25:22,862 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:25:22,865 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:25:22,865 - INFO - Running in CLI mode
+2026-01-01 20:25:22,866 - ERROR - Daemon encountered an error: CLI_Option() takes no arguments
+2026-01-01 20:26:14,052 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:26:14,059 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:26:14,060 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:26:14,063 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:26:14,063 - INFO - Running in CLI mode
+2026-01-01 20:26:14,063 - ERROR - Daemon encountered an error: CLI_Option() takes no arguments
+2026-01-01 20:27:19,840 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:27:19,848 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:27:19,848 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:27:19,852 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:27:19,852 - INFO - Running in CLI mode
+2026-01-01 20:27:19,852 - ERROR - Daemon encountered an error: CLI_Option() takes no arguments
+2026-01-01 20:27:40,435 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:27:40,443 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:27:40,443 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:27:40,447 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:27:40,447 - INFO - Running in CLI mode
+2026-01-01 20:27:40,447 - ERROR - Daemon encountered an error: CLI_Option() takes no arguments
+2026-01-01 20:28:22,778 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:28:22,785 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:28:22,786 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:28:22,790 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:28:22,790 - INFO - Running in CLI mode
+2026-01-01 20:30:13,749 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:30:13,758 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:30:13,758 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:30:13,762 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:30:13,762 - INFO - Running in CLI mode
+2026-01-01 20:30:16,433 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:31:30,444 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:31:30,456 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:31:30,457 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:31:30,461 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:31:30,462 - INFO - Running in CLI mode
+2026-01-01 20:31:32,249 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:32:02,311 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:32:02,319 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:32:02,319 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:32:02,324 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:32:02,324 - INFO - Running in CLI mode
+2026-01-01 20:32:02,959 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:32:49,045 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:32:49,053 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:32:49,053 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:32:49,057 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:32:49,057 - INFO - Running in CLI mode
+2026-01-01 20:32:51,044 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:33:27,550 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:33:27,557 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:33:27,557 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:33:27,557 - ERROR - Daemon encountered an error: YoutubeDownloader.__init__() got an unexpected keyword argument 'output_directory'
+2026-01-01 20:34:23,851 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:34:23,851 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:34:23,855 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:34:23,855 - INFO - Output directory set to: downloads
+2026-01-01 20:34:23,855 - INFO - Running in CLI mode
+2026-01-01 20:34:25,025 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:34:35,766 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:34:35,766 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:34:35,770 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:34:35,770 - INFO - Output directory set to: downloads
+2026-01-01 20:34:35,770 - INFO - Running in CLI mode
+2026-01-01 20:34:36,363 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:35:30,523 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:35:30,523 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:35:30,527 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:35:30,527 - INFO - Output directory set to: downloads
+2026-01-01 20:35:30,527 - INFO - Running in CLI mode
+2026-01-01 20:35:31,884 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:35:47,037 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:35:47,038 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:35:47,042 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:35:47,042 - INFO - Output directory set to: downloads
+2026-01-01 20:35:47,042 - INFO - Running in CLI mode
+2026-01-01 20:35:47,705 - ERROR - Daemon encountered an error: YoutubeDownloaderCLI.__init__.<locals>.<lambda>() missing 1 required positional argument: 'value'
+2026-01-01 20:37:15,049 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:37:15,049 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:37:15,053 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:37:15,053 - INFO - Output directory set to: downloads
+2026-01-01 20:37:15,054 - INFO - Running in CLI mode
+2026-01-01 20:37:15,972 - ERROR - Daemon encountered an error: select_output_directory() missing 1 required positional argument: 'value'
+2026-01-01 20:38:06,888 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:38:06,888 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:38:06,892 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:38:06,892 - INFO - Output directory set to: downloads
+2026-01-01 20:38:06,892 - INFO - Running in CLI mode
+2026-01-01 20:38:16,064 - ERROR - Daemon encountered an error: name 'value' is not defined
+2026-01-01 20:39:05,031 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:39:05,031 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:39:05,035 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:39:05,035 - INFO - Output directory set to: downloads
+2026-01-01 20:39:05,035 - INFO - Running in CLI mode
+2026-01-01 20:39:19,502 - INFO - Output directory set to: C:/Users/torippi/Downloads/youtube
+2026-01-01 20:40:35,572 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:41:47,273 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:41:47,273 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:41:47,278 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:41:47,278 - INFO - Output directory set to: downloads
+2026-01-01 20:41:47,278 - INFO - Running in CLI mode
+2026-01-01 20:41:50,156 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:42:21,724 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:42:21,724 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:42:21,730 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:42:21,730 - INFO - Output directory set to: downloads
+2026-01-01 20:42:21,730 - INFO - Running in CLI mode
+2026-01-01 20:42:26,298 - INFO - Starting download for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:42:30,381 - INFO - Download finished, now post-processing...
+2026-01-01 20:42:30,583 - INFO - Download finished, now post-processing...
+2026-01-01 20:42:30,754 - INFO - Completed download for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:42:30,754 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:42:53,465 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:42:53,466 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:42:53,469 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:42:53,470 - INFO - Output directory set to: downloads
+2026-01-01 20:42:53,470 - INFO - Running in CLI mode
+2026-01-01 20:44:02,710 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:44:02,710 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:44:02,714 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:44:02,714 - INFO - Output directory set to: downloads
+2026-01-01 20:44:02,714 - INFO - Running in CLI mode
+2026-01-01 20:45:55,819 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:45:55,819 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:45:55,823 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:45:55,823 - INFO - Output directory set to: downloads
+2026-01-01 20:45:55,823 - INFO - Running in CLI mode
+2026-01-01 20:45:55,823 - ERROR - Daemon encountered an error: 'CLI_Option' object has no attribute 'default'
+2026-01-01 20:46:22,543 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:46:22,544 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:46:22,547 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:46:22,548 - INFO - Output directory set to: downloads
+2026-01-01 20:46:22,548 - INFO - Running in CLI mode
+2026-01-01 20:50:07,327 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:50:07,327 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:50:07,331 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:50:07,331 - INFO - Output directory set to: downloads
+2026-01-01 20:50:07,331 - INFO - Running in CLI mode
+2026-01-01 20:50:12,538 - INFO - Output directory set to: C:/Users/torippi/Downloads/youtube
+2026-01-01 20:50:41,621 - ERROR - Daemon encountered an error: 10
+2026-01-01 20:50:44,601 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:50:44,601 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:50:44,605 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:50:44,605 - INFO - Output directory set to: downloads
+2026-01-01 20:50:44,605 - INFO - Running in CLI mode
+2026-01-01 20:51:02,512 - INFO - Starting download for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:51:04,382 - INFO - Completed download for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:51:04,383 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=gf1nkBz1-YQ
+2026-01-01 20:54:03,667 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:54:03,667 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:54:03,671 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:54:03,671 - INFO - Output directory set to: downloads
+2026-01-01 20:54:03,671 - INFO - Running in CLI mode
+2026-01-01 20:56:14,150 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:56:14,151 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:56:14,155 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:56:14,155 - INFO - Output directory set to: downloads
+2026-01-01 20:56:14,155 - INFO - Running in CLI mode
+2026-01-01 20:56:17,163 - ERROR - Daemon encountered an error: 'CLI_Menu' object has no attribute 'display'
+2026-01-01 20:56:31,548 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:56:31,549 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:56:31,553 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:56:31,553 - INFO - Output directory set to: downloads
+2026-01-01 20:56:31,553 - INFO - Running in CLI mode
+2026-01-01 20:57:02,404 - ERROR - Daemon encountered an error: 20
+2026-01-01 20:59:13,824 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:59:13,824 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 20:59:13,824 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 20:59:13,828 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 20:59:13,828 - INFO - Output directory set to: downloads
+2026-01-01 20:59:13,828 - INFO - Running in CLI mode
+2026-01-01 20:59:19,677 - ERROR - Daemon encountered an error: 'YoutubeDownloader' object has no attribute 'set_log_level'
+2026-01-01 21:00:08,333 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:00:08,333 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:00:08,333 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:00:08,337 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:00:08,337 - INFO - Output directory set to: downloads
+2026-01-01 21:00:08,337 - INFO - Running in CLI mode
+2026-01-01 21:00:54,461 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:01:13,762 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:01:13,762 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:01:13,762 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:01:13,766 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:01:13,766 - INFO - Output directory set to: downloads
+2026-01-01 21:01:13,766 - INFO - Running in CLI mode
+2026-01-01 21:02:26,756 - ERROR - Daemon encountered an error: 20
+2026-01-01 21:02:27,441 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:02:27,441 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:02:27,441 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:02:27,445 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:02:27,445 - INFO - Output directory set to: downloads
+2026-01-01 21:02:27,445 - INFO - Running in CLI mode
+2026-01-01 21:03:27,802 - ERROR - Daemon encountered an error: 20
+2026-01-01 21:03:28,728 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:03:28,728 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:03:28,729 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:03:28,732 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:03:28,732 - INFO - Output directory set to: downloads
+2026-01-01 21:03:28,733 - INFO - Running in CLI mode
+2026-01-01 21:03:32,471 - ERROR - Daemon encountered an error: 20
+2026-01-01 21:04:14,984 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:04:14,984 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:04:14,984 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:04:14,988 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:04:14,988 - INFO - Output directory set to: downloads
+2026-01-01 21:04:14,988 - INFO - Running in CLI mode
+2026-01-01 21:04:32,467 - INFO - Output directory set to: C:/Users/torippi/Downloads/youtube
+2026-01-01 21:23:20,211 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:23:20,211 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:23:20,211 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:23:20,215 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:23:20,215 - INFO - Output directory set to: downloads
+2026-01-01 21:23:20,215 - INFO - Running in CLI mode
+2026-01-01 21:23:25,671 - INFO - Output directory set to: C:/Users/torippi/Downloads/youtube
+2026-01-01 21:23:34,103 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:23:34,103 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:23:34,103 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:23:34,107 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:23:34,107 - INFO - Output directory set to: downloads
+2026-01-01 21:23:34,108 - INFO - Running in CLI mode
+2026-01-01 21:24:10,168 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:24:10,168 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:24:10,168 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:24:10,172 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:24:10,172 - INFO - Output directory set to: downloads
+2026-01-01 21:24:10,172 - INFO - Running in CLI mode
+2026-01-01 21:24:14,772 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:24:14,772 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:24:14,772 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:24:14,776 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:24:14,776 - INFO - Output directory set to: downloads
+2026-01-01 21:24:14,776 - INFO - Running in CLI mode
+2026-01-01 21:31:25,405 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:31:25,405 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:31:25,405 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:31:25,409 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:31:25,409 - INFO - Output directory set to: downloads
+2026-01-01 21:31:25,409 - INFO - Running in CLI mode
+2026-01-01 21:33:01,952 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:33:01,953 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:33:01,953 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:33:01,956 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:33:01,957 - INFO - Output directory set to: downloads
+2026-01-01 21:33:01,957 - INFO - Running in CLI mode
+2026-01-01 21:33:59,440 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:33:59,440 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:33:59,440 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:33:59,444 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:33:59,444 - INFO - Output directory set to: downloads
+2026-01-01 21:33:59,444 - INFO - Running in CLI mode
+2026-01-01 21:34:36,822 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:34:36,822 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:34:36,822 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:34:36,826 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:34:36,826 - INFO - Output directory set to: downloads
+2026-01-01 21:34:36,826 - INFO - Running in CLI mode
+2026-01-01 21:36:09,931 - INFO - Starting download for URL: https://youtu.be/s4DxPeLNVuw?si=VV2WqdZNy63zescB&t=74
+2026-01-01 21:36:13,104 - INFO - Download finished, now post-processing...
+2026-01-01 21:36:13,277 - INFO - Download finished, now post-processing...
+2026-01-01 21:36:13,436 - INFO - Completed download for URL: https://youtu.be/s4DxPeLNVuw?si=VV2WqdZNy63zescB&t=74
+2026-01-01 21:36:13,436 - INFO - Enqueued download job for URL: https://youtu.be/s4DxPeLNVuw?si=VV2WqdZNy63zescB&t=74
+2026-01-01 21:38:22,121 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:38:22,121 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:38:22,122 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:38:22,125 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:38:22,125 - INFO - Output directory set to: downloads
+2026-01-01 21:38:22,126 - INFO - Running in CLI mode
+2026-01-01 21:44:27,291 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:44:27,291 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:44:27,291 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:44:27,295 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:44:27,296 - INFO - Output directory set to: downloads
+2026-01-01 21:44:27,296 - INFO - Running in CLI mode
+2026-01-01 21:44:50,935 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:44:50,935 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:44:50,935 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:44:50,939 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:44:50,939 - INFO - Output directory set to: downloads
+2026-01-01 21:44:50,939 - INFO - Running in CLI mode
+2026-01-01 21:45:19,106 - INFO - Output directory set to: C:/Users/torippi/Downloads/youtube
+2026-01-01 21:45:42,101 - INFO - Starting download for URL: https://www.youtube.com/watch?v=Yv6shy_9KVM&list=RDYv6shy_9KVM&start_radio=1
+2026-01-01 21:45:55,322 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:45:55,322 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:45:55,322 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:45:55,326 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:45:55,326 - INFO - Output directory set to: downloads
+2026-01-01 21:45:55,326 - INFO - Running in CLI mode
+2026-01-01 21:46:01,628 - INFO - Starting download for URL: https://www.youtube.com/watch?v=Yv6shy_9KVM
+2026-01-01 21:46:05,155 - INFO - Download finished, now post-processing...
+2026-01-01 21:46:05,677 - INFO - Download finished, now post-processing...
+2026-01-01 21:46:05,840 - INFO - Completed download for URL: https://www.youtube.com/watch?v=Yv6shy_9KVM
+2026-01-01 21:46:05,840 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=Yv6shy_9KVM
+2026-01-01 21:46:32,149 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:46:32,149 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 21:46:32,149 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 21:46:32,153 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 21:46:32,153 - INFO - Output directory set to: downloads
+2026-01-01 21:46:32,153 - INFO - Running in CLI mode
+2026-01-01 21:46:49,145 - ERROR - Daemon encountered an error: type object 'FileProcessor' has no attribute 'open_file'
+2026-01-01 22:00:51,557 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:00:51,558 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:00:51,558 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:00:51,562 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:00:51,562 - INFO - Output directory set to: downloads
+2026-01-01 22:00:51,562 - INFO - Running in CLI mode
+2026-01-01 22:00:53,954 - INFO - Starting download for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:00:58,845 - INFO - Download finished, now post-processing...
+2026-01-01 22:00:58,967 - INFO - Download finished, now post-processing...
+2026-01-01 22:00:59,135 - INFO - Completed download for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:00:59,136 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:02:38,509 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:02:38,509 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:02:38,509 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:02:38,513 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:02:38,513 - INFO - Output directory set to: downloads
+2026-01-01 22:02:38,513 - INFO - Running in CLI mode
+2026-01-01 22:02:42,956 - INFO - Starting download for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:02:45,037 - INFO - Completed download for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:02:45,038 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:02:55,920 - INFO - Starting download for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:02:58,009 - INFO - Download finished, now post-processing...
+2026-01-01 22:02:58,140 - INFO - Download finished, now post-processing...
+2026-01-01 22:02:58,273 - INFO - Completed download for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:02:58,273 - INFO - Enqueued download job for URL: https://www.youtube.com/watch?v=1xQAAH0VyQ4
+2026-01-01 22:08:27,363 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:08:27,364 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:08:27,364 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:08:27,368 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:08:27,368 - INFO - Output directory set to: downloads
+2026-01-01 22:08:27,368 - INFO - Running in CLI mode
+2026-01-01 22:08:33,895 - ERROR - Daemon encountered an error: FileProcessor.convert_to_audio() missing 1 required positional argument: 'output_path'
+2026-01-01 22:08:53,897 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:08:53,897 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:08:53,897 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:08:53,901 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:08:53,901 - INFO - Output directory set to: downloads
+2026-01-01 22:08:53,901 - INFO - Running in CLI mode
+2026-01-01 22:08:58,269 - ERROR - Daemon encountered an error: module 'ffmpeg' has no attribute 'input'
+2026-01-01 22:09:59,020 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:09:59,021 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:09:59,021 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:09:59,024 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:09:59,025 - INFO - Output directory set to: downloads
+2026-01-01 22:09:59,025 - INFO - Running in CLI mode
+2026-01-01 22:10:02,753 - ERROR - Daemon encountered an error: 'str' object has no attribute 'file_path'
+2026-01-01 22:11:12,270 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:11:12,270 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:11:12,270 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:11:12,274 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:11:12,274 - INFO - Output directory set to: downloads
+2026-01-01 22:11:12,274 - INFO - Running in CLI mode
+2026-01-01 22:11:15,415 - ERROR - Daemon encountered an error: 'NoneType' object has no attribute 'decode'
+2026-01-01 22:11:37,257 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:11:37,257 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:11:37,257 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:11:37,261 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:11:37,261 - INFO - Output directory set to: downloads
+2026-01-01 22:11:37,262 - INFO - Running in CLI mode
+2026-01-01 22:11:39,582 - ERROR - Daemon encountered an error: 'NoneType' object has no attribute 'decode'
+2026-01-01 22:12:25,992 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:12:25,993 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:12:25,993 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:12:25,997 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:12:25,997 - INFO - Output directory set to: downloads
+2026-01-01 22:12:25,997 - INFO - Running in CLI mode
+2026-01-01 22:12:28,362 - ERROR - Daemon encountered an error: 'NoneType' object has no attribute 'decode'
+2026-01-01 22:12:58,557 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:12:58,557 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:12:58,557 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:12:58,561 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:12:58,561 - INFO - Output directory set to: downloads
+2026-01-01 22:12:58,561 - INFO - Running in CLI mode
+2026-01-01 22:13:01,808 - ERROR - Daemon encountered an error: 'NoneType' object has no attribute 'decode'
+2026-01-01 22:13:42,275 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:13:42,275 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:13:42,275 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:13:42,279 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:13:42,279 - INFO - Output directory set to: downloads
+2026-01-01 22:13:42,279 - INFO - Running in CLI mode
+2026-01-01 22:15:00,950 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:15:00,951 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:15:00,951 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:15:00,954 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:15:00,955 - INFO - Output directory set to: downloads
+2026-01-01 22:15:00,955 - INFO - Running in CLI mode
+2026-01-01 22:18:24,198 - INFO - Starting download for URL: Yv6shy_9KVM
+2026-01-01 22:18:28,129 - INFO - Download finished, now post-processing...
+2026-01-01 22:18:28,434 - INFO - Download finished, now post-processing...
+2026-01-01 22:18:28,583 - INFO - Completed download for URL: Yv6shy_9KVM
+2026-01-01 22:18:28,583 - INFO - Enqueued download job for URL: Yv6shy_9KVM
+2026-01-01 22:19:25,558 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:19:25,558 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:19:25,558 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:19:25,562 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:19:25,562 - INFO - Output directory set to: downloads
+2026-01-01 22:19:25,562 - INFO - Running in CLI mode
+2026-01-01 22:19:33,252 - ERROR - Daemon encountered an error: 'FileProcessor' object has no attribute 'open_file'
+2026-01-01 22:19:46,423 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:19:46,423 - INFO - Starting YouTube Downloader Daemon
+2026-01-01 22:19:46,423 - INFO - Starting YouTube Downloader in cli mode
+2026-01-01 22:19:46,427 - WARNING - yt-dlp not found. Install it for better functionality: https://github.com/yt-dlp/yt-dlp#installation
+2026-01-01 22:19:46,427 - INFO - Output directory set to: downloads
+2026-01-01 22:19:46,427 - INFO - Running in CLI mode

@@ -1,0 +1,7 @@
+downloads:
+  default_format: bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best
+  max_concurrent_downloads: 1
+  output_dir: C:/Users/torippi/Downloads/youtube
+logs:
+  level: info
+  output_dir: logs
